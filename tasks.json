@@ -406,10 +406,10 @@
       "id": 32,
       "title": "Continue session fx-rates-step-8-recap in lamproom on asus",
       "detail": "Resume claude code session fx-rates-step-8-recap in the lamproom repo on the asus machine.",
-      "status": "pending",
+      "status": "done",
       "category": "work",
       "created": "2026-10-16",
-      "completed": null,
+      "completed": "2026-10-19",
       "tags": [
         "lamproom",
         "asus",
