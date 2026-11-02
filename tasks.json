@@ -416,7 +416,23 @@
         "claude",
         "fx-rates"
       ]
+    },
+    {
+      "id": 33,
+      "title": "Start plan payspace-go-live step 1 via /tdd on Asus in phort repo",
+      "detail": "Deployment brief. Sending machine: git push origin main (only unpushed commit is e43e81a); copy .env (production PaySpace credentials) and ~/.claude/projects/-home-ekkerd-projects-phort/memory/first-deployment.md to the new machine, adjusting the memory path and adding its line to MEMORY.md. On the Asus: pull repo; uvx uv@0.13.6 python install 3.15.2; uv sync (Docker needed for tests); ssh phast@raspi-phast must work by step 11; tell Claude 'Start plan payspace-go-live step 1 via /tdd' (plan in docs/plans/ekkerdthomas/3-in-progress/); re-run uv run pytest -q first (last result 64 passed).",
+      "status": "pending",
+      "category": "work",
+      "created": "2026-11-02",
+      "completed": null,
+      "tags": [
+        "phort",
+        "asus",
+        "payspace",
+        "deploy",
+        "tdd"
+      ]
     }
   ],
-  "next_id": 33
+  "next_id": 34
 }
