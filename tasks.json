@@ -432,7 +432,23 @@
         "deploy",
         "tdd"
       ]
+    },
+    {
+      "id": 34,
+      "title": "phaze #606 \u2014 WP9 schedule commit: wire PhXClient to PhX job-dates flags and operations/planned-dates route",
+      "detail": "GitHub issue (labelled: enhancement): https://github.com/Phygital-Tech-Stack/phaze/issues/606 \u2014 Phaze side of the WP9 schedule-commit dependency: PhXClient methods, request/response models, reply parsing and mock-transport fixtures for PUT /api/WipJob/jobs/dates (WIPTJB, new setDateCalcMethodManual + validateOnly flags) and PUT /api/WipJob/operations/planned-dates (WIPTJL, 1-100 operations, per-operation operations[] reply). Contract: PhX docs/api/schedule-commit.md. PhX commits 02f68f7, 609b849, e72aa0d. WP9 feature itself is BrainerHub's package (R-9.1..R-9.15, AC-9.1..AC-9.15).",
+      "status": "pending",
+      "category": "work",
+      "created": "2026-11-12",
+      "completed": null,
+      "tags": [
+        "phaze",
+        "github",
+        "wp9",
+        "phxclient",
+        "brainerhub"
+      ]
     }
   ],
-  "next_id": 34
+  "next_id": 35
 }
