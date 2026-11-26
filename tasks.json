@@ -448,7 +448,22 @@
         "phxclient",
         "brainerhub"
       ]
+    },
+    {
+      "id": 35,
+      "title": "Run session in phlow repo: read ~/phlow-grw-public-url-brief.md and carry out that brief",
+      "detail": "Start a session in the phlow repo. Read ~/phlow-grw-public-url-brief.md and carry out that brief. Bring the design back to Ekkerd BEFORE building. Deploy nothing without his go-ahead.",
+      "status": "pending",
+      "category": "work",
+      "created": "2026-11-26",
+      "completed": null,
+      "tags": [
+        "phlow",
+        "grw",
+        "brief",
+        "session"
+      ]
     }
   ],
-  "next_id": 35
+  "next_id": 36
 }
