@@ -463,7 +463,23 @@
         "brief",
         "session"
       ]
+    },
+    {
+      "id": 36,
+      "title": "Phaze (desktop-ultra): pick up session 57cf80da \u2014 review Codex diff, screenshots light+dark, validate and commit",
+      "detail": "Park note updated. To pick up in the phaze repo on desktop-ultra: claude --resume 57cf80da-6fed-470b-a90a-06fb7de2deea, then /checkpoint resume. Next steps: review Codex's diff, screenshots for Ekkerd in light and dark, then validate and commit.",
+      "status": "pending",
+      "category": "work",
+      "created": "2026-12-01",
+      "completed": null,
+      "tags": [
+        "phaze",
+        "desktop-ultra",
+        "claude",
+        "checkpoint",
+        "codex"
+      ]
     }
   ],
-  "next_id": 36
+  "next_id": 37
 }
