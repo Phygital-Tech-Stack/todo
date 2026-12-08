@@ -479,7 +479,22 @@
         "checkpoint",
         "codex"
       ]
+    },
+    {
+      "id": 37,
+      "title": "Continue session 'Lamproom management accounts' in Lamproom repo on Asus",
+      "detail": "Resume the claude session 'Lamproom management accounts' in the Lamproom repo on the Asus machine.",
+      "status": "pending",
+      "category": "work",
+      "created": "2026-12-08",
+      "completed": null,
+      "tags": [
+        "lamproom",
+        "asus",
+        "claude",
+        "accounts"
+      ]
     }
   ],
-  "next_id": 37
+  "next_id": 38
 }
